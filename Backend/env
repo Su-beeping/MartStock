@@ -1,0 +1,2 @@
+PORT=5000
+MONGO_URI=mongodb+srv://sufian:12361224@cluster0.tfsajog.mongodb.net/martstock?appName=Cluster0
